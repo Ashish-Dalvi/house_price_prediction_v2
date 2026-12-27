@@ -1,0 +1,6 @@
+outs:
+- md5: b21789b2c2fd437bdf7bde8e53dcbb61.dir
+  size: 281697771
+  nfiles: 7
+  hash: md5
+  path: champion_model

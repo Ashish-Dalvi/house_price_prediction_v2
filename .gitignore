@@ -1,1 +1,21 @@
+# Conda / Python virtual environment
 venv/
+ 
+# EDA report (made by src/eda.py; MLflow keeps a copy in every run)
+reports/
+ 
+# MLflow local files
+mlflow.db
+mlartifacts/
+ 
+# Jupyter and Python cache
+.ipynb_checkpoints/
+__pycache__/
+ 
+# macOS
+.DS_Store 
+
+# Model files downloaded or copied by MLFlow (Module 06 and 07)
+champion_model/
+docker-build/model_dir/
+champion_model/model.skopsdocker-build/model_dir/
